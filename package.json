@@ -1,0 +1,19 @@
+{
+  "name": "ai-copywriter-playground",
+  "version": "1.0.0",
+  "description": "Day 093 - AI Copywriter Playground",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.1",
+    "openai": "^6.49.0"
+  }
+}
