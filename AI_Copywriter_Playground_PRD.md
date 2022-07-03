@@ -1,6 +1,6 @@
 # Product Requirements Document (PRD)
 
-**Project Title:** Day 093 - AI Copywriter Playground
+**Project Title:** AI Copywriter Playground
 **Category:** Vanilla JS & Node.js - AI Frontend/Backend Utilities
 **Target Audience:** Marketers, Freelancers.
 
@@ -19,8 +19,8 @@ A lightweight clone of Jasper.ai. The "AI Copywriter Playground" features a clea
 
 ### 3.1 Required Directory Structure
 ```text
-Day_093_AI_Copywriter_Playground/
-├── Day_093_AI_Copywriter_Playground_PRD.md
+AI_Copywriter_Playground/
+├── AI_Copywriter_Playground_PRD.md
 ├── README.md
 ├── package.json
 ├── .gitignore

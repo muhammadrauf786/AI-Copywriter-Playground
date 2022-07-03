@@ -1,4 +1,4 @@
-# Day 093 - AI Copywriter Playground
+# AI Copywriter Playground
 
 A lightweight Marketing SaaS clone of Jasper.ai. Generates professional marketing copy from a simple 1-sentence prompt using various proven templates.
 
