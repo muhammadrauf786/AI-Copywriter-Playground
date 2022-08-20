@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Copywriter Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Sidebar for History -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>History</h2>
+      <button id="clearHistoryBtn" class="text-btn">Clear</button>
+    </div>
+    <div class="history-list" id="historyList">
+      <!-- History items will populate here -->
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <header class="top-nav">
+      <h1>AI Copywriter <span>Playground</span></h1>
+      <p>Generate high-converting marketing copy in seconds.</p>
+    </header>
+
+    <div class="editor-layout">
+      <!-- Input Section -->
+      <section class="input-panel">
+        <div class="form-group">
+          <label for="templateSelect">Template</label>
+          <select id="templateSelect">
+            <option value="pas">PAS (Problem, Agitate, Solution)</option>
+            <option value="aida">AIDA (Attention, Interest, Desire, Action)</option>
+            <option value="facebook_ad">Facebook Ad</option>
+            <option value="cold_email">Cold Email</option>
+            <option value="blog_intro">Blog Post Intro</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="toneSlider">Tone: <span id="toneLabel">Witty</span></label>
+          <input type="range" id="toneSlider" min="0" max="100" value="50">
+          <div class="tone-markers">
+            <span>Professional</span>
+            <span>Witty</span>
+            <span>Aggressive</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="promptInput">What is your product about? (1 sentence)</label>
+          <textarea id="promptInput" rows="3" placeholder="e.g., A new AI software that helps freelance writers generate blogs 10x faster." autocomplete="off"></textarea>
+        </div>
+
+        <button id="generateBtn" class="primary-btn">
+          <span class="btn-text">Generate Copy</span>
+          <span class="loader hidden"></span>
+        </button>
+
+        <div id="errorMsg" class="error-msg hidden"></div>
+      </section>
+
+      <!-- Output Section -->
+      <section class="output-panel">
+        <div class="output-header">
+          <h3>Generated Output</h3>
+          <button id="copyBtn" class="outline-btn" disabled>Copy to Clipboard</button>
+        </div>
+        <div class="output-content" id="outputContent">
+          <p class="placeholder-text">Your generated copy will appear here...</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast hidden">Copied to clipboard!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
