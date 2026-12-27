@@ -1,27 +1,53 @@
-# AI Copywriter Playground
+# AI Copywriter Playground: Marketing Copy Generator Sketch
 
-A lightweight Marketing SaaS clone of Jasper.ai. Generates professional marketing copy from a simple 1-sentence prompt using various proven templates.
+A small marketing copy sketch: pick PAS, AIDA, Facebook Ad, Cold Email or Blog Intro, set a tone, type one product sentence, and read one generated draft with a local history sidebar.
 
-## Features
-- **Templates:** Supports PAS (Problem, Agitate, Solution), AIDA, Facebook Ad, Cold Email, and Blog Intro frameworks.
-- **Tone Slider:** Adjust the tone dynamically from "Professional" to "Witty" to "Aggressive".
-- **History Sidebar:** Saves all generated copy locally to your browser (`localStorage`) so you never lose a great idea.
-- **Rate Limiting:** Backend protected by `express-rate-limit` to prevent abuse.
+Write-up with honest limits: https://muhammadrauf.com/ai-copywriter-playground-marketing-copy-generator/
 
-## Setup
-1. Clone this repository.
-2. Run `npm install` to install dependencies.
-3. Create a `.env` file and add your `OPENAI_API_KEY`:
-   ```
-   OPENAI_API_KEY=your_sk_key_here
-   ```
-4. Run `npm start` to launch the server on port 3000.
-5. Open your browser to `http://localhost:3000`.
+## Honest scope
+
+- Template values are checked against a server side allowlist, the rate limit is implemented at twenty requests per fifteen minutes per address, the key stays on the server, a missing key is stated plainly, the button disables with a loader, errors render as safe text, history restores prompt and template, labels and viewport are present, and the Supertest file covers missing prompt, invalid template and static serving.
+- The brief is one sentence. No audience, offer, proof, price, destination, brand voice, language or length fields, so statistics, guarantees and testimonial shaped claims can be invented with no fact check pass or warning. The high converting headline claim is never measured.
+- Each framework is one descriptive sentence. PAS and AIDA sections are never separated or verified, Facebook Ad has no length or ad policy pass, Cold Email subject and body return merged with no personalisation or spam consideration, and only one variation is generated despite the plan promising multiple.
+- The tone slider maps a hundred points to three words, and the server interpolates the tone value into the system instruction with no allowlist, so a direct caller can steer the persona. Prompt type and length are unchecked, with no output cap, temperature setting or truncation check.
+- Generated copy is inserted as raw HTML and stored history replays it through the same renderer. Copy toast fires before clipboard confirmation. Output is not editable, with no undo, diff or version comparison.
+- History is unbounded plain browser storage with no search, single delete or export. Corrupt stored data crashes startup, a full quota can surface as a generation error, tone is not stored, and the stored date is never displayed. No privacy notice for prompts sent to a third party model.
+
+## Installation
+
+```bash
+git clone https://github.com/muhammadrauf786/AI-Copywriter-Playground.git
+cd AI-Copywriter-Playground
+npm install
+# Create a .env file with OPENAI_API_KEY, then:
+npm start
+```
+
+## Usage
+
+Use disposable product descriptions for brainstorming, and read every draft like a contract before sending. Verify every number, claim and guarantee yourself. Do not expose the endpoint publicly until brief fields, claim checks, tone allowlist, escaped editable output and history recovery exist.
 
 ## Testing
-Run `npm test` to execute the Jest test suite.
 
----
+Syntax checks passed on all three JavaScript files on 28 December 2026. The existing Jest and Supertest suite covers missing prompt, invalid template and static file serving, but was not run in this check because dependencies are not installed. No server, browser or model was run. This README is based on a static trace of the committed source.
 
-### White-Hat Educational Disclaimer
-*This project is built for educational and productivity purposes as part of a 365-day AI project challenge. It demonstrates template-based AI generation and basic API rate-limiting techniques.*
+## Build order
+
+1. Brief fields for audience, offer and proof.
+2. Claim check pass with flagged numbers.
+3. Structured template sections, verified.
+4. Multiple variations, side by side.
+5. Tone allowlist on the server.
+6. Escape output, make it editable.
+7. History cap, validation, safe recovery.
+8. Copy confirmation, keyboard history items.
+9. Auth, quota and daily budget.
+10. Privacy notice before first prompt.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Treat generated copy as an unexamined draft until checked.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
